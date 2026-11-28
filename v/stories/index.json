@@ -29,7 +29,8 @@
    "hook": "محافظتج بعيدة عن الموصل؟",
    "scheduled": [
     "2026-11-23 15:30 IG+FB story",
-    "2026-11-26 18:30 IG+FB story"
+    "2026-11-26 18:30 IG+FB story",
+    "2026-12-03 14:30 TikTok"
    ]
   },
   {
@@ -44,7 +45,8 @@
    "scheduled": [
     "2026-11-22 23:00 IG+FB story",
     "2026-11-25 15:30 IG+FB story",
-    "2026-11-28 18:30 IG+FB story"
+    "2026-11-28 18:30 IG+FB story",
+    "2026-11-30 14:30 TikTok"
    ]
   },
   {
@@ -73,7 +75,8 @@
    "scheduled": [
     "2026-11-22 13:30 IG+FB story",
     "2026-11-25 20:30 IG+FB story",
-    "2026-11-28 15:30 IG+FB story"
+    "2026-11-28 15:30 IG+FB story",
+    "2026-12-04 14:30 TikTok"
    ]
   },
   {
@@ -148,7 +151,8 @@
    "hook": "بعيدة عن محلنا؟",
    "scheduled": [
     "2026-11-24 15:30 IG+FB story",
-    "2026-11-27 20:30 IG+FB story"
+    "2026-11-27 20:30 IG+FB story",
+    "2026-12-05 14:30 TikTok"
    ]
   },
   {
@@ -221,7 +225,8 @@
    "hook": "تدرين وين ينخاط بشتج؟",
    "scheduled": [
     "2026-11-24 18:30 IG+FB story",
-    "2026-11-27 15:30 IG+FB story"
+    "2026-11-27 15:30 IG+FB story",
+    "2026-12-02 14:30 TikTok"
    ]
   },
   {
@@ -235,7 +240,9 @@
    "hook": "تدرين شوكت تدفعين؟",
    "photos": "MR155-01, MR169-20, MR167-01",
    "music": "song-library s30",
-   "scheduled": []
+   "scheduled": [
+    "2026-11-29 14:30 TikTok"
+   ]
   },
   {
    "file": "st17-fabric-craft.mp4",
@@ -248,7 +255,9 @@
    "hook": "لا توقفين عند شكل البشت!",
    "photos": "MR165-01, MR158-01, MR169-01",
    "music": "song-library s27",
-   "scheduled": []
+   "scheduled": [
+    "2026-12-01 14:30 TikTok"
+   ]
   }
  ],
  "note_2026-11-28": "IG/FB story slots on hold: since 24 Nov Mohanad posts only real in-shop videos on IG/FB himself (Claude: memes only there); the 28 Nov IG/FB stories were already drafts. TikTok 14:30 daily continues."
