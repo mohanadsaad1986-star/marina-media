@@ -196,7 +196,8 @@
    "scheduled": [
     "2026-11-23 23:00 IG+FB story",
     "2026-11-26 13:30 IG+FB story",
-    "2026-11-26 14:30 TikTok"
+    "2026-11-26 14:30 TikTok",
+    "2026-12-12 14:30 TikTok"
    ]
   },
   {
@@ -270,7 +271,9 @@
    "hook": "شنو يخلّي القطعة تبقى ببالج؟",
    "photos": "MR238-04, MR238-27, MR245-01",
    "music": "song-library s26",
-   "scheduled": []
+   "scheduled": [
+    "2026-12-06 14:30 TikTok"
+   ]
   },
   {
    "file": "st19-delivery-sage-iris.mp4",
@@ -283,7 +286,9 @@
    "hook": "الذوق الحلو ما يحتاج ضجّة",
    "photos": "MR240-02, MR240-29, MR225-05",
    "music": "song-library s31",
-   "scheduled": []
+   "scheduled": [
+    "2026-12-11 14:30 TikTok"
+   ]
   },
   {
    "file": "st20-iraqi-cream-waves.mp4",
@@ -296,7 +301,9 @@
    "hook": "تدرين وين ينخاط بشتج؟",
    "photos": "MR235-15, MR235-42, MR188-04",
    "music": "song-library s28",
-   "scheduled": []
+   "scheduled": [
+    "2026-12-08 14:30 TikTok"
+   ]
   },
   {
    "file": "st21-fabric-rose-diagonal.mp4",
@@ -309,7 +316,9 @@
    "hook": "لا توقفين عند شكل البشت!",
    "photos": "MR187-29, MR189-02, MR243-02",
    "music": "song-library s27",
-   "scheduled": []
+   "scheduled": [
+    "2026-12-10 14:30 TikTok"
+   ]
   },
   {
    "file": "st22-shop-latte-columns.mp4",
@@ -322,7 +331,9 @@
    "hook": "ما تدرين شوكت تمرّين علينا؟",
    "photos": "MR238-27, MR240-29, MR235-42",
    "music": "song-library s30",
-   "scheduled": []
+   "scheduled": [
+    "2026-12-09 14:30 TikTok"
+   ]
   },
   {
    "file": "st23-delivery-lilac-stars.mp4",
@@ -335,7 +346,9 @@
    "hook": "محافظتج بعيدة عن الموصل؟",
    "photos": "MR245-01, MR243-02, MR225-05",
    "music": "song-library s31",
-   "scheduled": []
+   "scheduled": [
+    "2026-12-07 14:30 TikTok"
+   ]
   }
  ],
  "note_2026-11-28": "IG/FB story slots on hold: since 24 Nov Mohanad posts only real in-shop videos on IG/FB himself (Claude: memes only there); the 28 Nov IG/FB stories were already drafts. TikTok 14:30 daily continues.",
