@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-12-05",
  "rules": "no same video within 3 days; one topic per day; no identical looks back to back; IG/FB stories only; TikTok normal video",
  "stories": [
   {
@@ -258,7 +258,86 @@
    "scheduled": [
     "2026-12-01 14:30 TikTok"
    ]
+  },
+  {
+   "file": "st18-price-plum-blinds.mp4",
+   "topic": "price",
+   "look": "#FBF3EE/#E7CFD6 diag bg, diagstripe pattern, round photo, blinds photo transition, rise text entrance",
+   "voiceover": "MARINA-VO-20261101-30S-01-AI-STUDIO (x1.18 speed)",
+   "voice": "AI Studio tool (Marina female)",
+   "duration": 32.79,
+   "made": "2026-12-05",
+   "hook": "شنو يخلّي القطعة تبقى ببالج؟",
+   "photos": "MR238-04, MR238-27, MR245-01",
+   "music": "song-library s26",
+   "scheduled": []
+  },
+  {
+   "file": "st19-delivery-sage-iris.mp4",
+   "topic": "delivery",
+   "look": "#F4F1E8/#DCE3D6 radial bg, scallop pattern, oval photo, zoom photo transition, mask text entrance",
+   "voiceover": "MARINA-VO-20261101-30S-02-AI-STUDIO (x1.18 speed)",
+   "voice": "AI Studio tool (Marina female)",
+   "duration": 32.79,
+   "made": "2026-12-05",
+   "hook": "الذوق الحلو ما يحتاج ضجّة",
+   "photos": "MR240-02, MR240-29, MR225-05",
+   "music": "song-library s31",
+   "scheduled": []
+  },
+  {
+   "file": "st20-iraqi-cream-waves.mp4",
+   "topic": "iraqi-made",
+   "look": "#FFF9F0/#F1DCCB vert bg, waves pattern, hex photo, slide photo transition, scale text entrance",
+   "voiceover": "MARINA-VO-2026-11-03-12-جودة-لين",
+   "voice": "AI Studio tool (Marina female)",
+   "duration": 23.49,
+   "made": "2026-12-05",
+   "hook": "تدرين وين ينخاط بشتج؟",
+   "photos": "MR235-15, MR235-42, MR188-04",
+   "music": "song-library s28",
+   "scheduled": []
+  },
+  {
+   "file": "st21-fabric-rose-diagonal.mp4",
+   "topic": "fabric",
+   "look": "#F8E9EC/#FDF6F2 diag bg, bokeh pattern, diag photo, wipe photo transition, side text entrance",
+   "voiceover": "MARINA-VO-2026-11-03-13-جودة-لين",
+   "voice": "AI Studio tool (Marina female)",
+   "duration": 21.89,
+   "made": "2026-12-05",
+   "hook": "لا توقفين عند شكل البشت!",
+   "photos": "MR187-29, MR189-02, MR243-02",
+   "music": "song-library s27",
+   "scheduled": []
+  },
+  {
+   "file": "st22-shop-latte-columns.mp4",
+   "topic": "shop",
+   "look": "#EFE2D3/#F9F2EA vert bg, columns pattern, round photo, rise photo transition, drop text entrance",
+   "voiceover": "MARINA-VO-2026-11-03-14-عنوان-لين",
+   "voice": "AI Studio tool (Marina female)",
+   "duration": 22.87,
+   "made": "2026-12-05",
+   "hook": "ما تدرين شوكت تمرّين علينا؟",
+   "photos": "MR238-27, MR240-29, MR235-42",
+   "music": "song-library s30",
+   "scheduled": []
+  },
+  {
+   "file": "st23-delivery-lilac-stars.mp4",
+   "topic": "delivery",
+   "look": "#F3EEF8/#FBF7F2 radial bg, stars pattern, round photo, drop photo transition, rise text entrance",
+   "voiceover": "MARINA-VO-2026-11-04-06-توصيل-لين",
+   "voice": "AI Studio tool (Marina female)",
+   "duration": 24.28,
+   "made": "2026-12-05",
+   "hook": "محافظتج بعيدة عن الموصل؟",
+   "photos": "MR245-01, MR243-02, MR225-05",
+   "music": "song-library s31",
+   "scheduled": []
   }
  ],
- "note_2026-11-28": "IG/FB story slots on hold: since 24 Nov Mohanad posts only real in-shop videos on IG/FB himself (Claude: memes only there); the 28 Nov IG/FB stories were already drafts. TikTok 14:30 daily continues."
+ "note_2026-11-28": "IG/FB story slots on hold: since 24 Nov Mohanad posts only real in-shop videos on IG/FB himself (Claude: memes only there); the 28 Nov IG/FB stories were already drafts. TikTok 14:30 daily continues.",
+ "note_2026-12-05": "IG/FB story slots stay on hold (owner 3 Dec: no AI images/videos on IG/FB at all, stories included). TikTok 14:30 daily continues."
 }
